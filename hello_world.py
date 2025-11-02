@@ -1,1 +1,3 @@
 print('Hello world')
+print('Day2 work')
+print('Day 2 git need to complete')
